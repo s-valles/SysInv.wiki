@@ -1,4 +1,4 @@
-# Welcome to the SysInv wiki!
+# Welcome to the SysInv Wiki!
 
 ***
 
@@ -22,14 +22,17 @@ Numero de serie de la computadora encontrado de manera fisica en el activo.
 ##  Locacion
 Sitio en el que se estara utilizando el activo.
 
-# Botones de Editar y Eliminar
+# Caracteristicas
 
-# Listado de Sistemas Totales
+## Botones de Editar y Eliminar
+Elementos dentro del programa que se mostraran a lado de cada activo registrado y nos permitiran, como su nombre lo dice, editar o eliminar el activo seleccionado.
+
+## Listado de Sistemas Totales
+Se muestran todos los sistemas registrados en manera de lista.
 
 # Forma de Ingreso de Datos de los Sistemas
-
-# Edicion de Datos de los Sistemas
-
-# Eliminar Sistemas
-
-# Mostrar Datos del Sistema
+La forma para el ingreso de datos nos mostrara las siguientes cajas de entrada para rellenar los datos de cada activo:
+- ID
+- Nombre
+- Numero de Serie
+- Locacion
